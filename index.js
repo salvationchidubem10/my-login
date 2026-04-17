@@ -65,9 +65,9 @@ app.post('/login', (req, res) => {
 
   const {userPassword} = req.body;
 
-  const password = process.env.PASSWORD;
+  //const password = process.env.PASSWORD;
 
-  if (userPassword === password) {
+  if (userPassword === 'IloveJesus') {
     res.sendFile(path.join(__dirname, 'public/home.html'));
   } else {
     res.send('Wrong password');
