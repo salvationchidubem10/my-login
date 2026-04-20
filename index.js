@@ -57,6 +57,10 @@ app.get('/', (req, res) => {
 });
 
 app.post('/login', (req, res) => {
+
+  if (!userPassword || username) {
+    alert('Please fill in')
+  }
 //   console.log('POST /login hit');
 //   console.log('BODY:', req.body);
 

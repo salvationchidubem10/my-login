@@ -1,0 +1,23 @@
+container{
+    display: flex;
+}
+form{
+    
+}
+
+form input{
+    margin-bottom: 20px;
+}
+
+input{
+    padding: 4px 7px;
+    border: none;
+    border-bottom: 2px solid black;
+    display: flex;
+    justify-content: center;
+    
+}
+input:focus{
+    border-color: blue;
+    background-color: rgba(0, 204, 255, 0.089);
+}
