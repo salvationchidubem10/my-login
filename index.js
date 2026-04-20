@@ -57,21 +57,17 @@ app.get('/', (req, res) => {
 });
 
 app.post('/login', (req, res) => {
-
-  if (!userPassword || username) {
-    alert('Please fill in')
-  }
 //   console.log('POST /login hit');
 //   console.log('BODY:', req.body);
 
   //   console.log('FORM SUBMITTED');
   // console.log(req.body);
 
-  const {userPassword} = req.body;
+  const {username, userPassword} = req.body;
 
   //const password = process.env.PASSWORD;
 
-  if (userPassword === 'IloveJesus') {
+  if (username === 'admin' && userPassword === 'IloveJesus') {
     res.sendFile(path.join(__dirname, 'public/home.html'));
   } else {
     res.send('Wrong password');
