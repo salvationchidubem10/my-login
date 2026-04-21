@@ -67,10 +67,16 @@ app.post('/login', (req, res) => {
 
   //const password = process.env.PASSWORD;
 
-  if (username === 'admin' && userPassword === 'IloveJesus') {
+  if (username === 'admin' && userPassword === 'Jesus') {
     res.sendFile(path.join(__dirname, 'public/home.html'));
   } else {
     res.send('Wrong password');
+  }
+
+  if (username === 'admin') {
+    res.sendFile(path.join(__dirname, 'public/home.html'));
+  } else {
+    res.send('Wrong username');
   }
 });
 
